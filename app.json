@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Respiro",
+    "slug": "respiro-reflexiones",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#EDF1EA"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.respiro.reflexiones"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
